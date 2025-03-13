@@ -1,5 +1,5 @@
 dataset_params:
-  root_dir: /path/to/dataset
+  root_dir: ../DataSet/Q1
   num_classes : 2
 
 model_params:
